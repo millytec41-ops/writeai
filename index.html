@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="https://base44.com/logo_v2.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Google Search Console Verification — replace content value with your actual token from GSC -->
+    <!-- <meta name="google-site-verification" content="YOUR_GSC_VERIFICATION_TOKEN" /> -->
+
+    <!-- Primary SEO -->
+    <title>WriteAI – Free AI Writing Assistant | Blog Writer, SEO Writer & More</title>
+    <meta name="description" content="Generate high-quality, SEO-optimized blog posts, articles, emails, and more in seconds with WriteAI's free AI writing tools. No sign-up required." />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="WriteAI" />
+    <link rel="canonical" href="https://www.writeai.website/" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.writeai.website/" />
+    <meta property="og:title" content="WriteAI – Free AI Writing Assistant" />
+    <meta property="og:description" content="Create SEO-optimized blog posts, articles, emails, and more with AI. Fast, free, and plagiarism-free." />
+    <meta property="og:image" content="https://www.writeai.website/og-image.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="WriteAI – Free AI Writing Assistant" />
+    <meta name="twitter:description" content="Create SEO-optimized blog posts, articles, emails, and more with AI." />
+
+    <!-- Schema.org: WebSite -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "WriteAI",
+      "url": "https://www.writeai.website",
+      "description": "Free AI-powered writing assistant for blog posts, articles, SEO content, emails, social media captions, and more.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.writeai.website/tools?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- Schema.org: Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "WriteAI",
+      "url": "https://www.writeai.website",
+      "logo": "https://www.writeai.website/logo.png",
+      "sameAs": [
+        "https://www.writeai.website"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "support@writeai.website",
+        "availableLanguage": "English"
+      }
+    }
+    </script>
+
+    <!-- Schema.org: SoftwareApplication -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "WriteAI – Free AI Writing Assistant",
+      "url": "https://www.writeai.website",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Web",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "WriteAI is a free AI writing tool that generates blog posts, SEO articles, emails, social media captions, product descriptions, and more in seconds.",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "2134",
+        "bestRating": "5"
+      },
+      "featureList": [
+        "AI Blog Post Writer",
+        "SEO Content Generator",
+        "Paraphrasing Tool",
+        "Grammar Checker",
+        "Email Writer",
+        "Social Media Caption Generator",
+        "Product Description Writer",
+        "YouTube Script Writer",
+        "AI Text Summarizer",
+        "Meta Description Generator",
+        "Ad Copy Generator",
+        "Cover Letter Writer"
+      ]
+    }
+    </script>
+
+    <!-- Schema.org: FAQPage (improves rich snippets in Google) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is WriteAI free to use?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, WriteAI is completely free to use. No credit card or sign-up is required to access our AI writing tools." }
+        },
+        {
+          "@type": "Question",
+          "name": "What types of content can WriteAI generate?",
+          "acceptedAnswer": { "@type": "Answer", "text": "WriteAI can generate blog posts, SEO articles, emails, social media captions, product descriptions, YouTube scripts, ad copy, cover letters, meta descriptions, and more — 13+ tools in total." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the content generated by WriteAI SEO-optimized?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. All content generated by WriteAI is crafted with proper heading structure, keyword integration, and readability best practices to help you rank on search engines." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does WriteAI support multiple languages?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, WriteAI supports content generation in multiple languages including English, Spanish, French, German, and more." }
+        }
+      ]
+    }
+    </script>
+    <script type="module" crossorigin src="/assets/index-F5HRw6Ip.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CscSMS5C.css">
+    <script type="module">
+if (window.self === window.top) {
+  let lastPath = "";
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  function trackPageView() {
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  trackPageView();
+}
+</script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
